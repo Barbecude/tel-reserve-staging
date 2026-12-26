@@ -1,0 +1,12 @@
+schema: "classroom50/repo-config/v1"
+classroom: "d3if-49-02"
+assignment: "tugas-besar-pbw2"
+owner:
+  username: "Barbecude"
+  id: 92206730
+  accepted_at: "2026-11-23T03:47:44Z"
+source:
+  owner: "d3rpla-pbw2"
+  owner_id: 327923699
+  repo: "pbw2-tubes-template-v1"
+  branch: "main"
